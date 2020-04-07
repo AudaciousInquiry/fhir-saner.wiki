@@ -7,8 +7,8 @@
    2. FEMA
    3. PPE
    4. Gender and Age Strata
-   5. Testing Resources
-   6. Staffing
+   5. Diagnostic Testing Resources
+   6. Staffing Measures
 5. Measure Examples
 6. Measure Execution Tools
    1. FHIRPath
@@ -21,6 +21,8 @@
    3. Laboratory Orders Codes (Codes identifying a COVID Test Result)
    4. Laboratory Result Codes (Codes identifying a COVID Test Result)
    5. Laboratory Result Values (Codes identifying a positive/negative test SARS-COV-2 Virus (Organism))
+   6. PPE Value Set
+   7. Staffing Training Categories and Status 
 9. SearchParameter Resource Definitions
 # Connectathon Planning and Execution
 
