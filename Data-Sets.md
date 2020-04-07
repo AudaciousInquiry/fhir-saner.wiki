@@ -1,0 +1,11 @@
+This page is a list of useful Public Data Sets that might be helpful for this project:
+
+* [CDC COVID Guidance](https://www.cdc.gov/nhsn/acute-care-hospital/covid19/index.html) for guidance templates
+  * [How to import data](https://www.cdc.gov/nhsn/pdfs/covid19/import-covid19-data-508.pdf)
+  * [.csv data set](https://www.cdc.gov/nhsn/pdfs/covid19/covid19-test-csv-import.csv)
+* [Hopitals and Care Facilities](https://hifld-geoplatform.opendata.arcgis.com/datasets/hospitals) including Address, GPS and other data.
+* [Public Health and Care Facilities](https://hifld-geoplatform.opendata.arcgis.com/search?groupIds=2900322cc0b14948a74dca886b7d7cfc) higher level category that leads to hospitals, urgent care centers, public health offices, pharmacies, etc.
+* [ESRI Hospital Beds](https://coronavirus-disasterresponse.hub.arcgis.com/datasets/definitivehc::definitive-healthcare-usa-hospital-beds/data) includes Licensed, Staffed and ICU Bed data for US Hospitals. ESRI and Johns Hopkins coordinated on the [JHU Corona Virus Map](https://coronavirus.jhu.edu/map.html) just about everyone is using.
+* [ONC Published](https://www.healthit.gov/isa/covid-19) a list of value sets related to COVID-19 and cross-links to PHIN VADS below.
+* [PHIN VADS](https://phinvads.cdc.gov/vads/SearchVocab.action) publishes a collection of COVID-19 related resources (cross-linked to ONC above)
+* [The COVID Tracking Project](https://covidtracking.com/api/) JSON and CSV format files with National and State Lab Data

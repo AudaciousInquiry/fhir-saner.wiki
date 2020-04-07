@@ -1,0 +1,21 @@
+This page attempts to answer the question about Bed classification. It presents information about what others are already doing with respect to Bed Classification and is based on data that has been made publicly available and widely shared.
+
+One data set is available at this point:
+1. FEMA
+  * [[../blob/master/resources/Template%20for%20Daily%20Hospital%20COVID-19%20Reporting.xlsx][FEMA Spreadsheet]]
+** Analysis
+
+** Data Sets Available
+|-
+|FEMA
+|-
+|New Diagnostic Tests Ordered/Received 
+|Cumulative Diagnostic Tests Ordered/Received
+|New Tests Resulted
+|Cumulative Specimens Rejected*
+|Cumulative Tests Performed
+|New Positive COVID-19 Tests
+|Cumulative Positive COVID-19 Tests
+|Percent Positive among Newly Resulted Tests
+|Cumulative Percent Positive among Resulted Tests
+|-

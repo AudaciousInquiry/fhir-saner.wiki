@@ -1,0 +1,16 @@
+This page attempts to answer the question about Patients.
+
+1. CDC: [[https://www.cdc.gov/nhsn/acute-care-hospital/covid19/][COVID-19 Patient Impact & Hospital Capacity Module]]
+  * [[https://www.cdc.gov/nhsn/pdfs/covid19/import-covid19-data-508.pdf][Importing COVID-19 Patient Module Denominator data forPatient Safety Component]] - includes the specific definitions for CDC attribute names in the Data Sets Available table below.
+  * [[https://www.cdc.gov/nhsn/pdfs/covid19/57.130-toi-508.pdf][Instructions for Completion of the COVID-19 Patient Impact and Hospital Capacity Module Form (CDC 57.130)]]- includes further definitions.
+
+** Analysis
+
+** Data Sets Available
+|-
+|CDC|Others to be completed
+|-
+|Facility ID # (CDC system generated)
+|Summary Census ID # (CDC system generated)
+|Collection Date (collectiondate)
+|-

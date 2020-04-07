@@ -1,0 +1,26 @@
+This page attempts to answer the question about Patient Summary Data (not individual patient data). 
+
+1. CDC: [[https://www.cdc.gov/nhsn/acute-care-hospital/covid19/][COVID-19 Patient Impact & Hospital Capacity Module]]
+  * [[https://www.cdc.gov/nhsn/pdfs/covid19/import-covid19-data-508.pdf][Importing COVID-19 Patient Module Denominator data forPatient Safety Component]] - includes the specific definitions for CDC attribute names in the Data Sets Available table below.
+  * [[https://www.cdc.gov/nhsn/pdfs/covid19/57.130-toi-508.pdf][Instructions for Completion of the COVID-19 Patient Impact and Hospital Capacity Module Form (CDC 57.130)]]- includes further definitions.
+
+** Analysis
+To be completed
+
+** Data Sets Available
+|-
+|CDC|Epic|
+|-
+||ICU Admissions Started
+||COVID-19 Admissions
+||COVID-19 ICU Admissions
+|Number of COVID-19 Hospital Patients (numC19HospPats)|Currently Admitted COVID-19 Patients
+|Number of COVID-19 Patients on Mechanical Ventilator (numC19MachVentPats)|Currently Admitted COVID-19 Patients on Ventilators
+|Number of COVID-19 Hospital Onset Patients (numC19HOPats)||
+|Number of COVID-19 Overflow Patients (numC19OverflowPats)||
+|Number of COVID-19 Patients of Mechnical Ventilato (numC19OFMechVentPats)||
+|Number of COVID-19 Patients who Died (numC19Died)|||
+||COVID-19 Average Length of Stay
+||COVID-19 Average Length of ICU Stay
+||COVID-19 Ventilator Hours
+|-

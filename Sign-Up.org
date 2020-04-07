@@ -1,0 +1,54 @@
+To get get added to this page, send an e-mail to [[mailto:kboone@ainq.com][Keith Boone]], or a DM via [[http://twitter.com/@motorcyle_guy][Twitter]], a request via [[https://chat.fhir.org/#narrow/pm-with/191387-kwboone][chat.fhir.org]], with your github username and commitment level as described below.  
+The following people and organizations have signed up to contribute to this project:
+
+|-
+|Person                                                  |Organization       |Level  |Role          |
+|-
+|[[mailto:kboone@ainq.com][Keith W. Boone (email)]], [[https://github.com/keithboone][(GitHub)]]        |Audacious Inquiry  |C, I, P|Technical Lead|
+|-
+|[[mailto:CCaballero@ainq.com][Christina Caballero (email)]]|Audacious Inquiry|D      |              |
+|[[mailto:kiser@ainq.com][Katie Iser (email)]]            |Audacious Inquiry  |D      |Associate     |
+|[[https://github.com/alseeley1uphealth][Al Seeley]]      |1upHealth          |C      |              |   
+|[[mailto:jeffrey.danford@allscripts.com][Jeff Danford]]  |Allscripts         |D      |              |
+|[[https://github.com/JohnMoehrke][John Moehrke]]         |ByLight Consulting |C      |Security Lead |
+|[[mailto:dcassel@carequality.org][Dave Cassel]]          |Carequality        |D      |              |
+|[[https://github.com/hbuitendijk][Hans Buitendijk]]      |Cerner             |C      |EHRA Liaison  |
+|[[https://github.com/brynrhodes][Bryn Rhodes]]           |Dynamic Content Group|C    |              |
+|[[https://github.com/afourquet][Andrea Fourquet]]        |eHealthSign        |D      |EMS Liaison   |
+|[[https://github.com/michaeldonnelly][Michael Donnelly]] |Epic               |C      |              |
+|[[mailto:steven.nichols@ge.com][Steve Nichols]]          |GE                 |D      |              |
+|[[mailto:Christopher.Lindop@ge.com][Chris Lindop]]       |GE                 |D      |              |
+|[[mailto:wkubick@hl7.org][Wayne Kubick]]                 |HL7                |T      |              |
+|[[https://github.com/a3vedi][Amit Trivedi]]              |IHE USA            |C      |IHE USA Liaison| 
+|[[https://github.com/smrobertson-kp][Scott Roberson]]    |Kaiser Permanente  |C      |Oasis Liaison |
+|[[https://github.com/BenLevy62][Ben Levy]]               |Lyniate            |D, T   |              |
+|[[mailto:sean.zitello@lyniate.com][Sean Zitello]]        |Lyniate            |D, T   |              |
+|[[mailto:jwall@meditech.com][Joe Wall]]                  |MediTech           |D      |              |
+|[[https://github.com/jmandel][Josh Mandel]]              |Microsoft          |C, T   |              |
+|[[https://github.com/GinoCanessa][Gino Canessa]]         |Microsoft          |C      |              |
+|[[https://github.com/cmoesel][Chris Moesel]]             |MITRE Corporation  |C      |Sushi Expert  |
+|[[https://github.com/seandavi][Sean Davis]]              |National Cancer Institute|D|              |
+|[[https://github.com/ekivemark][Mark Scrimshire]]        |New Wave           |C      |              |
+|[[mailto:devanchak@nextgen.com][Dale Evanchak]]          |NextGen            |D      |              |
+|[[mailto:bmoen@nextgen.com][Brent Moen]]                 |NextGen            |D      |              | 
+|[[mailto:duz1@cdc.gov][Austin Kreisler]]                 |NHSN               |D      |NHSN Liaison  |
+|[[https://github.com/rexbroo][Rex Brooks]]               |Oasis Open         |C      |              |
+|[[mailto:elysajones@yahoo.com][Elysa Jones]]             |Oasis Open         |C      |              |
+|[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
+|[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
+|[[https://github.com/awatson1978][Abigail Watson]]       |Symptomatic        |T      |              |
+|[[https://github.com/srenly-ucsf][Sondra Renly]]         |USCF               |C      |              |
+|-
+
+--------
+
+If you don't indicate your commitment level, you'll be listed as Developer or Contributor depending on what kind of access you are seeking.  Once you are a committer, you are free to come edit this page and update your contact information, otherwise your github profile page will be used as your contact information (not everyone wants their e-mail address to be public).
+
+The SANER Project welcomes participation from all individuals and organizations. There are four levels of commitment at this stage.  One can be involved at any combination of the four, although anyone participating in any way is considered to be also participating at the developer level.
+
++ Developer - Commits to reviewing and providing feedback on the specification by raising [[https://github.com/audaciousinquiry/saner-ig/issues][Issues]]
+  discussions in regularly scheduled [[https://github.com/audaciousinquiry/saner-ig/wiki/Meetings][Meetings]]], 
+  or providing feedback on The SANER Channel on [[https://chat.fhir.org/#narrow/stream/226195-Covid-19-Response/topic/The.20SANER.20Project][chat.fhir.org]].
++ Committer - Provides contributions in the form of text, examples, specification content, et cetera as a [[../graphs/contributors][Committer]] to this project.
++ Testing - Commits to participate in or support a virtual test event.
++ Pilot - Commits to pilot testing the specification at a real world implementation.

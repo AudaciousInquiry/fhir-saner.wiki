@@ -1,1 +1,10 @@
-Welcome to the fhir-saner wiki!
+If you are interested in this project, and would like to get more involved, please click this [Sign Up](Sign-Up) link.
+
+If you'd like to, you can
+* View the Guide on [GitHub Pages](https://audaciousinquiry.github.io/saner-ig/) or [the CI Build](http://build.fhir.org/ig/AudaciousInquiry/saner-ig/)
+* Learn more [About the SANER Project](About-The-SANER-Project)
+* [Sign Up](Sign-Up) to participate
+* Join our [Meetings](Meetings)
+* Catch up on our [Minutes](Minutes)
+* View the summaries of [Weekly Status](Weekly-Status)
+* Or read about our [Current Work](Current-Work)
