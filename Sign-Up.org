@@ -34,6 +34,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:duz1@cdc.gov][Austin Kreisler]]                 |NHSN               |D      |NHSN Liaison  |
 |[[https://github.com/rexbroo][Rex Brooks]]               |Oasis Open         |C      |              |
 |[[mailto:elysajones@yahoo.com][Elysa Jones]]             |Oasis Open         |C      |              |
+|Ryan Argentieri OS/ONC                                   |ONC                |C      |ONC Liaison   |
 |[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
 |[[https://github.com/awatson1978][Abigail Watson]]       |Symptomatic        |T      |              |
