@@ -8,3 +8,5 @@ If you'd like to, you can
 * Catch up on our [Minutes](Minutes)
 * View the summaries of [Weekly Status](Weekly-Status)
 * Or read about our [Current Work](Current-Work)
+
+You can also read The SANER [Two-page summary](https://docs.google.com/viewer?url=https://github.com/AudaciousInquiry/fhir-saner/wiki/images/SANER_Project_Overview.pdf)
