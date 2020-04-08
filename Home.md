@@ -1,7 +1,7 @@
 If you are interested in this project, and would like to get more involved, please click this [Sign Up](Sign-Up) link.
 
 If you'd like to, you can
-* View the Guide on [GitHub Pages](https://audaciousinquiry.github.io/saner-ig/) or [the CI Build](http://build.fhir.org/ig/AudaciousInquiry/saner-ig/)
+* View the Guide on [GitHub Pages](https://audaciousinquiry.github.io/fhir-saner/) or [the CI Build](http://build.fhir.org/ig/AudaciousInquiry/fhir-saner/)
 * Learn more [About the SANER Project](About-The-SANER-Project)
 * [Sign Up](Sign-Up) to participate
 * Join our [Meetings](Meetings)
