@@ -1,5 +1,8 @@
 4/06/2020:
 * Introducing [Ryan Argentieri](https://www.linkedin.com/in/ryan-dempsey-argentieri-13b9763/), our ONC Liaison
+* SANER in the News
+  + [HISTalk](https://histalk2.com/2020/04/07/news-4-8-20/)
+  + [Politico](https://www.politico.com/news/2020/04/07/kushner-coronavirus-surveillance-174165)
 * Connectathon planning begins today
 
 4/01/2020:
