@@ -37,7 +37,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
 |[[https://github.com/awatson1978][Abigail Watson]]       |Symptomatic        |T      |              |
-|[[https://github.com/srenly-ucsf][Sondra Renly]]         |USCF               |C      |              |
+|[[https://github.com/srenly-ucsf][Sondra Renly]]         |UCSF               |C      |              |
 |-
 
 --------
