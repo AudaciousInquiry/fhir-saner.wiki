@@ -1,3 +1,7 @@
+4/06/2020:
+* Introducing [Ryan Argentieri](https://www.linkedin.com/in/ryan-dempsey-argentieri-13b9763/), our ONC Liaison
+* Connectathon planning begins today
+
 4/01/2020:
 * 100+ pages of implementation guidance, educational content and example resources and documentation
 * Open Source sample Generator (contributed by Microsoft)
