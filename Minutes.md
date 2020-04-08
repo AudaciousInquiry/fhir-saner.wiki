@@ -20,6 +20,4 @@
 
 ## Hot Topics
 
-### Project Management
-
 ## Action Items
