@@ -1,4 +1,4 @@
-If you are interested in this project, and would like to get more involved, please click this [Sign Up](Sign-Up) link.  Additional details can be found on the [The SANER Project Home Page](../).
+If you are interested in this project, and would like to get more involved, please click this [Sign Up](Sign-Up) link.  Additional details can be found on the [The SANER Project Home Page](Home).
 
 The Situation Awareness for Novel Epidemic Response Project a.k.a, the SANER Project was launched by [Audacious Inquiry](https://ainq.com) in response to concerns from public health departments, health information exchanges supporting public health, and inquiries from public health officials at the regional, state and Federal level in the US.
 
