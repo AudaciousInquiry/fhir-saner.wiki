@@ -1,3 +1,6 @@
+4/10/2020:
+* Connectathon planning is beginning.  The Connectathon Track page is here: https://confluence.hl7.org/display/FHIR/2020-05+Situation+Awareness+for+Novel+Epidemic+Response
+
 4/06/2020:
 * Introducing [Ryan Argentieri](https://www.linkedin.com/in/ryan-dempsey-argentieri-13b9763/), our ONC Liaison
 * SANER in the News
