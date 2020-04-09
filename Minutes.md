@@ -1,4 +1,5 @@
 # Minutes from Past Meetings 
+* [2020-04-10](%C2%A02020-04-10-Minutes) 4/10 Minutes
 * [2020-04-08](%C2%A02020-04-08-Minutes) 4/08 Minutes
 * [2020-04-06](%C2%A02020-04-06-Minutes) 4/06 Minutes
 * [2020-04-03](%C2%A02020-04-03-Minutes) 4/03 Minutes
