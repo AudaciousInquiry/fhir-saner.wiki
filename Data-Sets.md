@@ -6,6 +6,9 @@ This page is a list of useful Public Data Sets that might be helpful for this pr
 * [Hopitals and Care Facilities](https://hifld-geoplatform.opendata.arcgis.com/datasets/hospitals) including Address, GPS and other data.
 * [Public Health and Care Facilities](https://hifld-geoplatform.opendata.arcgis.com/search?groupIds=2900322cc0b14948a74dca886b7d7cfc) higher level category that leads to hospitals, urgent care centers, public health offices, pharmacies, etc.
 * [ESRI Hospital Beds](https://coronavirus-disasterresponse.hub.arcgis.com/datasets/definitivehc::definitive-healthcare-usa-hospital-beds/data) includes Licensed, Staffed and ICU Bed data for US Hospitals. ESRI and Johns Hopkins coordinated on the [JHU Corona Virus Map](https://coronavirus.jhu.edu/map.html) just about everyone is using.
+* [FIPS County Codes](https://catalog.data.gov/dataset/fips-county-code-look-up-tool) The US Census Bureau's online County Look-up Tool provides the unique 3-digit code for the Identification of Counties and Equivalent Entities of the United States, its Possessions, and Insular Areas.  This is a useful data set to identify counties as regions.
+* [FIPS State Codes](https://catalog.data.gov/dataset/fips-state-codes) Codes for the identification of the States, the District of Columbia, Puerto Rico, and the Insular Areas of the United States. Contains the 2-digit state FIPS code, postal abbreviation, and 8-digit Geographic Names Information Systems Identifier (GNISID)
+
 * [ONC Published](https://www.healthit.gov/isa/covid-19) a list of value sets related to COVID-19 and cross-links to PHIN VADS below.
 * [PHIN VADS](https://phinvads.cdc.gov/vads/SearchVocab.action) publishes a collection of COVID-19 related resources (cross-linked to ONC above)
 * [The COVID Tracking Project](https://covidtracking.com/api/) JSON and CSV format files with National and State Lab Data
