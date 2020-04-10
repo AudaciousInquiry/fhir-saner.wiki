@@ -3,16 +3,20 @@
 2. [Security Considerations Review](../../issues/51) (follow up with John)
 3. [Audit Event Content Review](../../issues/52) (not a priority for connectathon)
 4. Identify Use Cases (see User Stories) and Measure Development
+   For each of the following, ensure necessary Measure, MeasureReport, and any 
+   dependencies (e.g., ValueSet, CodingSystem, ConceptMap) exist for a Measure.
    1. Draft
-      1. CDC/NHSN
-      2. FEMA
+      1. [CDC/NHSN](../../issues/new)
+      2. [FEMA](../../issues/new)
    2. Experimental
-      1. PPE
-      2. Gender and Age Strata (consider race/ethnicity)
-      3. Diagnostic Testing Resources
-      4. Staffing Measures
-      5. SDOH Indicators
-5. Measure Examples
+      1. [PPE](../../issues/42)
+      2. [Gender and Age Strata](../../issues/44) (consider race/ethnicity)
+      3. [Diagnostic Testing Resources](../../issues/43)
+      4. [Staffing Measures](../../issues/new)
+      5. [SDOH Indicators](../../issues/new)
+5. Measure Resources
+   1. [Measure Profile](../../issues/new)
+   2. [Measure Report Profile](../../issues/new)
 6. Measure Execution Tools (not a priority for connectathon)
    1. [FHIRPath](../../issues/new)
    2. [CQL](../../issues/new)
@@ -22,7 +26,7 @@
    1. [Bed Classification](../../issues/new)
    2. [Ventilator Value Set](../../issues/new)
    3. Refer to Logica work
-      1. [Laboratory Orders Codes](../../issues/new) (Codes identifying a COVID Test Result)
+      1. [Laboratory Orders Codes](../../issues/new) (Codes identifying a COVID Test Order)
       2. [Laboratory Result Codes](../../issues/new) (Codes identifying a COVID Test Result)
       3. [Laboratory Result Values](../../issues/new) (Codes identifying a positive/negative test SARS-COV-2 Virus (Organism))
    4. [PPE Value Set](../../issues/new)
