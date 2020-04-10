@@ -2,7 +2,7 @@
 * Connectathon planning is beginning.  The Connectathon Track page is here: https://confluence.hl7.org/display/FHIR/2020-05+Situation+Awareness+for+Novel+Epidemic+Response
 * The SANER Project is participating in the [BU Resiliency Challenge](http://www.bu.edu/spark/2020/04/01/bu-spark-launches-resiliency-challenge/), Keith is a mentor, we may soon have other participants joining the project to help build Copes. 
 
-4/06/2020:
+4/08/2020:
 * Introducing [Ryan Argentieri](https://www.linkedin.com/in/ryan-dempsey-argentieri-13b9763/), our ONC Liaison
 * SANER in the News
   + [HISTalk](https://histalk2.com/2020/04/07/news-4-8-20/)
