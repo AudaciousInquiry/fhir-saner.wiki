@@ -1,6 +1,6 @@
 # Implementation Guide Development
 1. [Actor and Transaction Review](../issues/50) (follow up with John)  
-2. [Security Considerations Review](../issues/51) (follow up with John)
+2. [Security Considerations Review](../issues/45) (follow up with John)
 3. [Audit Event Content Review](../issues/52) (not a priority for connectathon)
 4. Identify Use Cases (see User Stories) and Measure Development
    For each of the following, ensure necessary Measure, MeasureReport, and any 
