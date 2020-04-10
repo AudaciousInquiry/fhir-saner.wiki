@@ -6,14 +6,14 @@
    For each of the following, ensure necessary Measure, MeasureReport, and any 
    dependencies (e.g., ValueSet, CodingSystem, ConceptMap) exist for a Measure.
    1. Draft
-      1. [CDC/NHSN *](../issues/54)
-      2. [FEMA *](../issues/55)
+      1. [CDC/NHSN](../issues/54)
+      2. [FEMA](../issues/55)
    2. Experimental
       1. [PPE](../issues/42)
       2. [Gender and Age Strata](../issues/44) (consider race/ethnicity)
       3. [Diagnostic Testing Resources](../issues/43)
-      4. [Staffing Measures *](../issues/41)
-      5. [SDOH Indicators *](../issues/56)
+      4. [Staffing Measures](../issues/41)
+      5. [SDOH Indicators](../issues/56)
 5. Measure Resources
    1. [Measure Profile *](../issues/new)
    2. [Measure Report Profile *](../issues/new)
