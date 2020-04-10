@@ -4,7 +4,7 @@
 * Azure FHIR Server
   * http://prototype-erp-fhir.azurewebsites.net/
 
-* HAPI Server DSTU2
+* HAPI Server DSTU2 - noting it exists, but not yet loaded with samples
   * https://covid19-under-fhir.smilecdr.com/baseDstu2/
 
 * URL hints
