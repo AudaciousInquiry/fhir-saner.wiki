@@ -19,6 +19,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:steven.nichols@ge.com][Steve Nichols]]          |GE                 |D      |              |
 |[[mailto:Christopher.Lindop@ge.com][Chris Lindop]]       |GE                 |D      |              |
 |[[mailto:wkubick@hl7.org][Wayne Kubick]]                 |HL7                |T      |              |
+|[[https://github.com/pmurta][Patrick Murta]]             |Humana             |D      |              |
 |[[https://github.com/a3vedi][Amit Trivedi]]              |IHE USA            |C      |IHE USA Liaison| 
 |[[https://github.com/smrobertson-kp][Scott Roberson]]    |Kaiser Permanente  |C      |Oasis Liaison |
 |[[https://github.com/BenLevy62][Ben Levy]]               |Lyniate            |D, T   |              |
@@ -37,6 +38,7 @@ The following people and organizations have signed up to contribute to this proj
 |Ryan Argentieri OS/ONC                                   |ONC                |C      |ONC Liaison   |
 |[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
+|[[https://github.com/AdamDolde-SAS][Adam Dolde]]         |SAS Institute      |D      |              |
 |[[https://github.com/awatson1978][Abigail Watson]]       |Symptomatic        |T      |              |
 |[[https://github.com/srenly-ucsf][Sondra Renly]]         |UCSF               |C      |              |
 |-
