@@ -1,0 +1,25 @@
+* HAPI Server R4
+  * https://covid19-under-fhir.smilecdr.com/baseR4/
+
+* Azure FHIR Server
+  * http://prototype-erp-fhir.azurewebsites.net/
+
+* HAPI Server DSTU2
+  * https://covid19-under-fhir.smilecdr.com/baseDstu2/
+
+* URL hints
+  * Search for CDC Measure: 
+    * `Measure?url=http://build.fhir.org/ig/AudaciousInquiry/saner-ig/sanerCDC`
+    * `Measure?url=http%3A%2F%2Fbuild.fhir.org%2Fig%2FAudaciousInquiry%2Fsaner-ig%2FsanerCDC`
+
+  * Search for CDC MeasureReports:
+    * `MeasureReport?measure=http://build.fhir.org/ig/AudaciousInquiry/saner-ig/sanerCDC`
+    * `MeasureReport?measure=http%3A%2F%2Fbuild.fhir.org%2Fig%2FAudaciousInquiry%2Fsaner-ig%2FsanerCDC`
+
+  * Search for FEMA Measure
+    * `Measure?url=http://build.fhir.org/ig/AudaciousInquiry/saner-ig/sanerFEMA`
+    * `Measure?url=http%3A%2F%2Fbuild.fhir.org%2Fig%2FAudaciousInquiry%2Fsaner-ig%2FsanerFEMA`
+
+  * Search for FEMA MeasureReports:
+    * `MeasureReport?measure=http://build.fhir.org/ig/AudaciousInquiry/saner-ig/sanerFEMA`
+    * `MeasureReport?measure=http%3A%2F%2Fbuild.fhir.org%2Fig%2FAudaciousInquiry%2Fsaner-ig%2FsanerFEMA`
