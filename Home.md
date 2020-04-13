@@ -2,6 +2,7 @@ If you are interested in this project, and would like to get more involved, plea
 
 If you'd like to, you can
 * View the Guide on [GitHub Pages](https://audaciousinquiry.github.io/fhir-saner/) or [the CI Build](http://build.fhir.org/ig/AudaciousInquiry/fhir-saner/)
+* Connect to a test [FHIR Server](FHIR-Servers)
 * Learn more [About the SANER Project](About-The-SANER-Project)
 * [Sign Up](Sign-Up) to participate
 * Join our [Meetings](Meetings)
