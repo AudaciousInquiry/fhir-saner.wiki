@@ -7,6 +7,12 @@
 * HAPI Server DSTU2 - noting it exists, but not yet loaded with samples
   * https://covid19-under-fhir.smilecdr.com/baseDstu2/
 
+> One important note is that all auto-loaded data in the servers above is tagged:
+>
+>  `_tag=https://github.com/microsoft-healthcare-madison/learning-spike-erp|sample-data`
+>
+> For all URL hints below, please *also* include the `_tag` filter mentioned above.
+
 * URL hints
   * Search for CDC Measure: 
     * `Measure?url=http://build.fhir.org/ig/AudaciousInquiry/saner-ig/sanerCDC`
