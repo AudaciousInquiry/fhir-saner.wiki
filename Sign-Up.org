@@ -16,7 +16,12 @@ The following people and organizations have signed up to contribute to this proj
 |Nikolay Lipskiy                                          |CPR/DEO            |C      |Liaison to Center for Preparedness and Response|
 |[[https://github.com/brynrhodes][Bryn Rhodes]]           |Dynamic Content Group|C    |              |
 |[[https://github.com/afourquet][Andrea Fourquet]]        |eHealthSign        |D      |EMS Liaison   |
-|[[https://github.com/michaeldonnelly][Michael Donnelly]] |Epic               |C, T   |              |
+|[[https://github.com/michaeldonnelly][Michael Donnelly]] |Epic               |       |              |
+|[[https://github.com/healthgis][Jared Shoultz]]          |ESRI                       |              |
+|[[https://github.com/ThomasEmge][Thomas Emge]]           |ESRI               |       |              |
+|[[https://github.com/ajturner][Andrew Turner]]           |ESRI               |       |              |
+|[[https://github.com/adamajam][Adam Martin]]             |ESRI               |       |              |
+|[[Jhonatan Garrido Lecca]]                               |ESRI               |       |              |
 |[[mailto:steven.nichols@ge.com][Steve Nichols]]          |GE                 |D      |              |
 |[[mailto:Christopher.Lindop@ge.com][Chris Lindop]]       |GE                 |D      |              |
 |[[mailto:wkubick@hl7.org][Wayne Kubick]]                 |HL7                |T      |              |
