@@ -16,18 +16,18 @@ The following people and organizations have signed up to contribute to this proj
 |Nikolay Lipskiy                                          |CPR/DEO            |C      |Liaison to Center for Preparedness and Response|
 |[[https://github.com/brynrhodes][Bryn Rhodes]]           |Dynamic Content Group|C    |              |
 |[[https://github.com/afourquet][Andrea Fourquet]]        |eHealthSign        |D      |EMS Liaison   |
-|[[https://github.com/michaeldonnelly][Michael Donnelly]] |Epic               |       |              |
-|[[https://github.com/healthgis][Jared Shoultz]]          |ESRI                       |              |
-|[[https://github.com/ThomasEmge][Thomas Emge]]           |ESRI               |       |              |
-|[[https://github.com/ajturner][Andrew Turner]]           |ESRI               |       |              |
-|[[https://github.com/adamajam][Adam Martin]]             |ESRI               |       |              |
-|[[Jhonatan Garrido Lecca]]                               |ESRI               |       |              |
-|[[mailto:steven.nichols@ge.com][Steve Nichols]]          |GE                 |D      |              |
-|[[mailto:Christopher.Lindop@ge.com][Chris Lindop]]       |GE                 |D      |              |
+|[[https://github.com/michaeldonnelly][Michael Donnelly]] |Epic               |T      |              |
+|[[https://github.com/healthgis][Jared Shoultz]]          |ESRI               |T      |              |
+|[[https://github.com/ThomasEmge][Thomas Emge]]           |ESRI               |T      |              |
+|[[https://github.com/ajturner][Andrew Turner]]           |ESRI               |T      |              |
+|[[https://github.com/adamajam][Adam Martin]]             |ESRI               |T      |              |
+|[[Jhonatan Garrido Lecca]]                               |ESRI               |T      |              |
+|[[mailto:steven.nichols@ge.com][Steve Nichols]]          |GE                 |T      |              |
+|[[mailto:Christopher.Lindop@ge.com][Chris Lindop]]       |GE                 |T      |              |
 |[[mailto:wkubick@hl7.org][Wayne Kubick]]                 |HL7                |T      |              |
 |[[https://github.com/pmurta][Patrick Murta]]             |Humana             |D      |              |
 |[[https://github.com/a3vedi][Amit Trivedi]]              |IHE USA            |C      |IHE USA Liaison|
-|Max Wippich                                              |Juvare             |       |              | 
+|Max Wippich                                              |Juvare             |D      |              | 
 |[[https://github.com/smrobertson-kp][Scott Roberson]]    |Kaiser Permanente  |C      |Oasis Liaison |
 |[[https://github.com/BenLevy62][Ben Levy]]               |Lyniate            |D, T   |              |
 |[[mailto:sean.zitello@lyniate.com][Sean Zitello]]        |Lyniate            |D, T   |              |
@@ -42,7 +42,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:duz1@cdc.gov][Austin Kreisler]]                 |NHSN               |D      |NHSN Liaison  |
 |[[https://github.com/rexbroo][Rex Brooks]]               |Oasis Open         |C      |              |
 |[[mailto:elysajones@yahoo.com][Elysa Jones]]             |Oasis Open         |C      |              |
-|Ryan Argentieri OS/ONC                                   |ONC                |C      |ONC Liaison   |
+|Ryan Argentieri OS/ONC                                   |ONC                |T      |ONC Liaison   |
 |[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
 |[[https://github.com/AdamDolde-SAS][Adam Dolde]]         |SAS Institute      |D, T   |              |
@@ -62,3 +62,4 @@ The SANER Project welcomes participation from all individuals and organizations.
 + Committer - Provides contributions in the form of text, examples, specification content, et cetera as a [[../graphs/contributors][Committer]] to this project.
 + Testing - Commits to participate in or support a virtual test event.
 + Pilot - Commits to pilot testing the specification at a real world implementation.
++ Beyond - There's more there there, we just have to catch up to ourselves...
