@@ -2,8 +2,9 @@
 1. Ongoing work to clean up Measures section continues.  We have examples using data from The Covid Tracking Project for the guide, and also entire history by state for testing.  Targeted for end of week.
 2. First few chapters are being reworks to remove Bed/Location and revise with transactions using MeasureReport.
 3. First working version of CSV Cope is almost ready to be pushed to a [new repo](https://github.com/AudaciousInquiry/cope-csv-to-measurereport).
-4. Project is gaining attention: Appears in two decks being presented to HITAC today (EHRA and Epic)
+4. Project is gaining attention: Appears in two decks being presented to HITAC today ([EHRA](https://www.healthit.gov/sites/default/files/facas/2020-04-15_Cherie_Holmes-Henry_EHRA_Presentation.pdf) and [Epic](https://www.healthit.gov/sites/default/files/facas/2020-04-15_Jackie_Gerhart_Epic_Presentation.pdf))
 5. Ai's [press release](https://ainq.com/ai-launches-the-saner-project/) went out earlier this week.
+6. Connectathon registration page [is online](https://www.hl7.org/events/fhir/connectathon/2020/05/).
 
 4/10/2020:
 * Connectathon planning is beginning.  The Connectathon Track page is here: https://confluence.hl7.org/display/FHIR/2020-05+Situation+Awareness+for+Novel+Epidemic+Response
