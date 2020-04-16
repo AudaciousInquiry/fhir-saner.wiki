@@ -13,6 +13,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[https://github.com/JohnMoehrke][John Moehrke]]         |ByLight Consulting |C      |Security Lead |
 |[[mailto:dcassel@carequality.org][Dave Cassel]]          |Carequality        |D      |              |
 |[[https://github.com/hbuitendijk][Hans Buitendijk]]      |Cerner             |C      |EHRA Liaison  |
+|[[https://github.com/DougDeShazo][Doug DeShazo]]         |Cognizant Healthcare Practice|D      |    |
 |Nikolay Lipskiy                                          |CPR/DEO            |C      |Liaison to Center for Preparedness and Response|
 |[[https://github.com/brynrhodes][Bryn Rhodes]]           |Dynamic Content Group|C    |              |
 |[[https://github.com/afourquet][Andrea Fourquet]]        |eHealthSign        |D      |EMS Liaison   |
@@ -27,7 +28,8 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:wkubick@hl7.org][Wayne Kubick]]                 |HL7                |T      |              |
 |[[https://github.com/pmurta][Patrick Murta]]             |Humana             |D      |              |
 |[[https://github.com/a3vedi][Amit Trivedi]]              |IHE USA            |C      |IHE USA Liaison|
-|Max Wippich                                              |Juvare             |D      |              | 
+|Max Wippich                                              |Juvare             |D      |              |
+|Mike McGuire                                             |Juvare             |       |              | 
 |[[https://github.com/smrobertson-kp][Scott Roberson]]    |Kaiser Permanente  |C      |Oasis Liaison |
 |[[https://github.com/BenLevy62][Ben Levy]]               |Lyniate            |D, T   |              |
 |[[mailto:sean.zitello@lyniate.com][Sean Zitello]]        |Lyniate            |D, T   |              |
@@ -43,9 +45,11 @@ The following people and organizations have signed up to contribute to this proj
 |[[https://github.com/rexbroo][Rex Brooks]]               |Oasis Open         |C      |              |
 |[[mailto:elysajones@yahoo.com][Elysa Jones]]             |Oasis Open         |C      |              |
 |Ryan Argentieri OS/ONC                                   |ONC                |T      |ONC Liaison   |
+|Ben Moscovitch                                           |Pew Charitable Trusts|     |              |
 |[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
 |[[https://github.com/AdamDolde-SAS][Adam Dolde]]         |SAS Institute      |D, T   |              |
+|[[https://github.com/rswaineng][Rebecca Swain-Eng]]      |Swain-Eng Associates|C     |              |
 |[[https://github.com/awatson1978][Abigail Watson]]       |Symptomatic        |T      |              |
 |[[https://github.com/srenly-ucsf][Sondra Renly]]         |UCSF               |C      |              |
 |-
