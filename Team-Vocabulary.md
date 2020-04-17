@@ -1,3 +1,9 @@
-Team to get pedantic about value sets and code systems
+Team to get pedantic about vocabulary including:
+
+   * ValueSet
+   * CodingSystem
+   * ConceptMap
+   * NamingSystem
+
 
 Enter your name here
