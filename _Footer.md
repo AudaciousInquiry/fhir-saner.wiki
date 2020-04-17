@@ -1,1 +1,1 @@
-#  Situation Awareness for Novel Epidemic Response ![SANER Logo](https://github.com/AudaciousInquiry/fhir-saner/blob/master/SANERLogo.png)
+#  Situation Awareness for Novel Epidemic Response ![SANER Logo](https://github.com/AudaciousInquiry/fhir-saner/blob/master/SANERLogo-small.png)
