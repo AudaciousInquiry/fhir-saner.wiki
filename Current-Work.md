@@ -2,6 +2,7 @@
 1. Reviewed "Volume I" content with John Moerhke, path forward for actors/transactions is clearer and will be updated this weekend.
 2. MeasureReport examples completed sufficiently to begin work on Profile for MeasureReport, should be checked in later today.
 3. Deadlines for [Ballot recorded]()
+
 4/15/2020:
 1. Ongoing work to clean up Measures section continues.  We have examples using data from The Covid Tracking Project for the guide, and also entire history by state for testing.  Targeted for end of week.
 2. First few chapters are being reworks to remove Bed/Location and revise with transactions using MeasureReport.
