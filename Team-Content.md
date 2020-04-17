@@ -1,1 +1,1 @@
-Enter Your name here to volunteer to do prose content development
+Enter Your name here to volunteer to work on putting together the IG
