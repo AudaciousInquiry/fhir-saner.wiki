@@ -2,9 +2,9 @@ Team to address contacting State and Federal Public Health and gather needs and 
 
 * Outreach to FEMA, State and Local Public Health
 * Coordination with Public Health Professional Organizations
-** ASTHO
-** CSTE
-** ...
+   * ASTHO
+   * CSTE
+   * ...
 * Understanding PHA requirements
 
 
