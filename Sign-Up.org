@@ -22,7 +22,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[https://github.com/ThomasEmge][Thomas Emge]]           |ESRI               |T      |              |
 |[[https://github.com/ajturner][Andrew Turner]]           |ESRI               |T      |              |
 |[[https://github.com/adamajam][Adam Martin]]             |ESRI               |T      |              |
-|[[Jhonatan Garrido Lecca]]                               |ESRI               |T      |              |
+|[[https://github.com/garridolecca][Jhonatan Garrido Lecca]]|ESRI               |T      |              |
 |[[mailto:steven.nichols@ge.com][Steve Nichols]]          |GE                 |T      |              |
 |[[mailto:Christopher.Lindop@ge.com][Chris Lindop]]       |GE                 |T      |              |
 |[[mailto:wkubick@hl7.org][Wayne Kubick]]                 |HL7                |T      |              |
