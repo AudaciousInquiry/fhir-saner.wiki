@@ -65,6 +65,6 @@ The SANER Project welcomes participation from all individuals and organizations.
   discussions in regularly scheduled [[https://github.com/audaciousinquiry/saner-ig/wiki/Meetings][Meetings]]], 
   or providing feedback on The SANER Channel on [[https://chat.fhir.org/#narrow/stream/226195-Covid-19-Response/topic/The.20SANER.20Project][chat.fhir.org]].
 + Committer - Provides contributions in the form of text, examples, specification content, et cetera as a [[../graphs/contributors][Committer]] to this project.
-+ Testing - Commits to participate in or support a virtual test event.
++ Testing - Commits to participate in or support a [[https://confluence.hl7.org/display/FHIR/2020-05+Situation+Awareness+for+Novel+Epidemic+Response][virtual test event]].
 + Pilot - Commits to pilot testing the specification at a real world implementation.
 + Beyond - There's more there there, we just have to catch up to ourselves...
