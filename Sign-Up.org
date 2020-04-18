@@ -1,4 +1,4 @@
-To get get added to this page, send an e-mail to [[mailto:kboone@ainq.com][Keith Boone]], or a DM via [[http://twitter.com/@motorcyle_guy][Twitter]], a request via [[https://chat.fhir.org/#narrow/pm-with/191387-kwboone][chat.fhir.org]], with your github username and commitment level as described below.  
+To get get added to this page, send an e-mail to [[mailto:kboone@ainq.com][Keith Boone]], or a DM via [[http://twitter.com/@motorcyle_guy][Twitter]], a request via [[https://chat.fhir.org/#narrow/pm-with/191387-kwboone][chat.fhir.org]], with your github username and [[#commitment-levels][commitment level as described below]].  
 The following people and organizations have signed up to contribute to this project:
 
 |-
@@ -58,6 +58,7 @@ The following people and organizations have signed up to contribute to this proj
 
 If you don't indicate your commitment level, you'll be listed as Developer or Contributor depending on what kind of access you are seeking.  Once you are a committer, you are free to come edit this page and update your contact information, otherwise your github profile page will be used as your contact information (not everyone wants their e-mail address to be public).
 
+** Commitment Levels
 The SANER Project welcomes participation from all individuals and organizations. There are four levels of commitment at this stage.  One can be involved at any combination of the four, although anyone participating in any way is considered to be also participating at the developer level.
 
 + Developer - Commits to reviewing and providing feedback on the specification by raising [[https://github.com/audaciousinquiry/saner-ig/issues][Issues]]
