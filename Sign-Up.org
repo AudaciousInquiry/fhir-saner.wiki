@@ -45,7 +45,6 @@ The following people and organizations have signed up to contribute to this proj
 |[[https://github.com/rexbroo][Rex Brooks]]               |Oasis Open         |C      |              |
 |[[mailto:elysajones@yahoo.com][Elysa Jones]]             |Oasis Open         |C      |              |
 |Ryan Argentieri OS/ONC                                   |ONC                |T      |ONC Liaison   |
-|Ben Moscovitch                                           |Pew Charitable Trusts|     |              |
 |[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
 |[[https://github.com/AdamDolde-SAS][Adam Dolde]]         |SAS Institute      |D, T   |              |
