@@ -1,5 +1,3 @@
-This page attempts to answer the question about Bed classification. It presents information about what others are already doing with respect to Bed Classification and is based on data that has been made publicly available and widely shared.
-
 One data set is available at this point:
 1. FEMA
   * [[../blob/master/resources/Template%20for%20Daily%20Hospital%20COVID-19%20Reporting.xlsx][FEMA Spreadsheet]]
