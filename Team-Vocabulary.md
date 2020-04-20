@@ -7,3 +7,7 @@ Team to get pedantic about vocabulary including:
 
 
 Enter your name here
+
+Rebecca Swaineng
+Neil Robinson
+Rob McClure
