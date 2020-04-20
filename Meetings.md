@@ -1,5 +1,7 @@
 Meetings are scheduled for Monday/Wednesday/Friday at **12:00 noon Eastern**, **9am Pacific**.
 
+Overview meetings for new Participants are scheduled Tuesday/Thursday at **3:00 pm Eastern**, **12 noon Pacific**
+
 Minutes can be found on [Minutes](https://github.com/audaciousinquiry/fhir-saner/wiki/Minutes)
 
 Join from PC, Mac, Linux, iOS or Android: [https://meetings.ringcentral.com/j/4801247062](https://meetings.ringcentral.com/j/4801247062)
