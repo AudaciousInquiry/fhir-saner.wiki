@@ -10,7 +10,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:kiser@ainq.com][Katie Iser (email)]]            |Audacious Inquiry  |D      |Associate     |
 |[[https://github.com/alseeley1uphealth][Al Seeley]]      |1upHealth          |C      |              |   
 |[[mailto:jeffrey.danford@allscripts.com][Jeff Danford]]  |Allscripts         |D      |              |
-|Jarrel Woods                                             |Amazon Web Services|C      |              |
+|Jarrell Woods                                             |Amazon Web Services|C      |              |
 |[[https://github.com/JohnMoehrke][John Moehrke]]         |ByLight Consulting |C      |Security Lead |
 |[[mailto:dcassel@carequality.org][Dave Cassel]]          |Carequality        |D      |              |
 |[[https://github.com/hbuitendijk][Hans Buitendijk]]      |Cerner             |C      |EHRA Liaison  |
