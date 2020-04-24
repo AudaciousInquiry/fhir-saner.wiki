@@ -1,3 +1,8 @@
+4/24/2020:
+Please review Sample Hospital Data
+4/22/2020:
+Recordings and presentations for the SANER Testing Track are posted on [HL7 Confluence](https://confluence.hl7.org/display/FHIR/2020-05+Situation+Awareness+for+Novel+Epidemic+Response)
+
 4/17/2020:
 1. Reviewed "Volume I" content with John Moerhke, path forward for actors/transactions is clearer and will be updated this weekend.
 2. MeasureReport examples completed sufficiently to begin work on Profile for MeasureReport, should be checked in later today.
