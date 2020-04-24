@@ -4,6 +4,10 @@
 * Azure FHIR Server
   * http://prototype-erp-fhir.azurewebsites.net/
 
+* Audacious Inquiry
+  * http://54.158.178.69:8080/hapi-fhir-jpaserver/
+
+
 > One important note is that all auto-loaded data in the servers above is tagged:
 >
 >  `_tag=https://github.com/microsoft-healthcare-madison/learning-spike-erp|sample-data`
