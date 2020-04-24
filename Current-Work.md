@@ -1,6 +1,11 @@
 4/24/2020:
+
 Please review Sample Hospital Data
+
+First Cope [CSV to MeasureReport](https://github.com/AudaciousInquiry/cope-csv-to-measurereport) is working.
+
 4/22/2020:
+
 Recordings and presentations for the SANER Testing Track are posted on [HL7 Confluence](https://confluence.hl7.org/display/FHIR/2020-05+Situation+Awareness+for+Novel+Epidemic+Response)
 
 4/17/2020:
