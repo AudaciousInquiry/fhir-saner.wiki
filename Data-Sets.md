@@ -3,7 +3,7 @@ This page is a list of useful Public Data Sets that might be helpful for this pr
 * [CDC COVID Guidance](https://www.cdc.gov/nhsn/acute-care-hospital/covid19/index.html) for guidance templates
   * [How to import data](https://www.cdc.gov/nhsn/pdfs/covid19/import-covid19-data-508.pdf)
   * [.csv data set](https://www.cdc.gov/nhsn/pdfs/covid19/covid19-test-csv-import.csv)
-* [ARCGIS Published Data Sets](https://disasterresponse.maps.arcgis.com/home/group.html?id=e0140dbc514b48b5b90c351740c14639&view=list&searchTerm=#content)
+* [ARCGIS Published Data Sets](https://disasterresponse.maps.arcgis.com/home/group.html?id=e0140dbc514b48b5b90c351740c14639&view=list&searchTerm=#content) Data Sets that people have made publicly available through ARGGIS
 * [Hopitals and Care Facilities](https://hifld-geoplatform.opendata.arcgis.com/datasets/hospitals) including Address, GPS and other data.
 * [Hospital Cost and Utilization Project](https://www.hcup-us.ahrq.gov/databases.jsp) The HCUP family of administrative longitudinal databases contains encounter-level information on inpatient stays, emergency department visits, and ambulatory surgery in U.S. hospitals. These databases are created by AHRQ through a Federal-State-Industry partnership.
 * [Public Health and Care Facilities](https://hifld-geoplatform.opendata.arcgis.com/search?groupIds=2900322cc0b14948a74dca886b7d7cfc) higher level category that leads to hospitals, urgent care centers, public health offices, pharmacies, etc.
