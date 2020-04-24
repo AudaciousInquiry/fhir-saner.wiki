@@ -5,8 +5,8 @@ Measure Source
 * Report Complete/Incomplete Measure (create as client)
 * Report Complete/Incomplete Measure (search as server)
 
-(Incomplete measure supports partial reporting to an intermediary which would gather data from multiple sources
-to produce a final report).
+_Incomplete measure supports partial reporting to an intermediary which would gather data from multiple sources_
+_to produce a final report._
 
 Measure Consumer
 * Import Complete/Incomplete Measure (content only)
@@ -16,3 +16,5 @@ Measure Consumer
 Measure Intermediary 
 
 Any test for Measure Source or Measure Consumer above.
+
+NOTE: We should link to test scripts on HL7 Confluence page.
