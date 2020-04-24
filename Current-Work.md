@@ -2,7 +2,9 @@
 
 Please review Sample Hospital Data
 
-First Cope [CSV to MeasureReport](https://github.com/AudaciousInquiry/cope-csv-to-measurereport) is working.
+First Cope [CSV to MeasureReport](https://github.com/AudaciousInquiry/cope-csv-to-measurereport) is functional.
+
+Next steps is to build a FHIR Operation Endpoint
 
 4/22/2020:
 
