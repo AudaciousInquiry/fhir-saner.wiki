@@ -1,4 +1,6 @@
 # Minutes from Past Meetings 
+## All minutes after 4/22/20 are being regularly added to the HL7 Confluence page for the SANER Project [here](https://confluence.hl7.org/display/PA/FHIR-SANER+IG+Meeting+Agendas+and+Minutes).
+
 * [2020-04-22](%C2%A02020-04-22-Minutes) HL7 FHIR Connectathon Track Orientation (4/22 Minutes)
 * [2020-04-20](%C2%A02020-04-20-Minutes) 4/20 Minutes
 * [2020-04-17](%C2%A02020-04-17-Minutes) 4/17 Minutes
