@@ -58,7 +58,8 @@
 * Agenda Template 
 </details>
 <details><summary>Testing</summary>
-* [Register her for the HL7 Connectathon ](https://www.hl7.org/events/fhir/connectathon/2020/05/)
+
+* [Register here for the HL7 Connectathon ](https://www.hl7.org/events/fhir/connectathon/2020/05/)
 * [HL7 Saner Connectathon Testing Track](https://confluence.hl7.org/display/FHIR/2020-05+Situation+Awareness+for+Novel+Epidemic+Response)
 * [FHIR Servers](FHIR-Servers)
 * [Planning](Planning)
