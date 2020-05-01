@@ -28,7 +28,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:Christopher.Lindop@ge.com][Chris Lindop]]       |GE                 |T      |              |
 |[[mailto:wkubick@hl7.org][Wayne Kubick]]                 |HL7                |T      |              |
 |[[https://github.com/pmurta][Patrick Murta]]             |Humana             |D      |              |
-|[[https://github.com/a3vedi][Amit Trivedi]]              |IHE USA            |C      |IHE USA Liaison|
+|[[https://github.com/a3vedi][Amit Trivedi]]              |IHE USA            |T      |IHE USA Liaison|
 |Max Wippich                                              |Juvare             |D      |              |
 |Mike McGuire                                             |Juvare             |       |              | 
 |[[https://github.com/smrobertson-kp][Scott Roberson]]    |Kaiser Permanente  |C      |Oasis Liaison |
