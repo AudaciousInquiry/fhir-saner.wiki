@@ -49,12 +49,15 @@ The following people and organizations have signed up to contribute to this proj
 |[[mailto:Ben.Cooperman@pressganey.com][Ben Cooperman]]   |Press Ganey Associates LLC|C|             |
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
 |[[https://github.com/AdamDolde-SAS][Adam Dolde]]         |SAS Institute      |D, T   |              |
+|Gretta Boone*                                            |Student            |C      |              |
 |[[https://github.com/rswaineng][Rebecca Swain-Eng]]      |Swain-Eng Associates|C     |              |
 |[[https://github.com/awatson1978][Abigail Watson]]       |Symptomatic        |T      |              |
 |[[https://github.com/srenly-ucsf][Sondra Renly]]         |UCSF               |C      |              |
 |-
 
 --------
+
+\* Yes, she's related.
 
 If you don't indicate your commitment level, you'll be listed as Developer or Contributor depending on what kind of access you are seeking.  Once you are a committer, you are free to come edit this page and update your contact information, otherwise your github profile page will be used as your contact information (not everyone wants their e-mail address to be public).
 
