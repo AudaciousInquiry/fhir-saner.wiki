@@ -57,7 +57,7 @@ The following people and organizations have signed up to contribute to this proj
 
 --------
 
-* Yes, she's related.
+  *Yes, she's related.
 
 If you don't indicate your commitment level, you'll be listed as Developer or Contributor depending on what kind of access you are seeking.  Once you are a committer, you are free to come edit this page and update your contact information, otherwise your github profile page will be used as your contact information (not everyone wants their e-mail address to be public).
 
