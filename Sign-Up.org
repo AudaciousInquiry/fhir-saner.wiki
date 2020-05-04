@@ -32,7 +32,9 @@ The following people and organizations have signed up to contribute to this proj
 |Max Wippich                                              |Juvare             |D      |              |
 |Mike McGuire                                             |Juvare             |       |              | 
 |[[https://github.com/smrobertson-kp][Scott Roberson]]    |Kaiser Permanente  |C      |Oasis Liaison |
-|[[https://github.com/BenLevy62][Ben Levy]]               |Lyniate            |D, T   |              |
+|[[https://github.com/seanmcilvenna][Sean McIlvenna]      |Lantana Consulting |T      |              |
+|[[https://github.com/rgeimer][Rick Geimer]               |Lantana Consulting |T      |              |
+|[[https://github.com/BenLevy62][Ben Levy]]                |Lyniate            |D, T   |              |
 |[[mailto:sean.zitello@lyniate.com][Sean Zitello]]        |Lyniate            |D, T   |              |
 |[[mailto:jwall@meditech.com][Joe Wall]]                  |MediTech           |D      |              |
 |[[https://github.com/jmandel][Josh Mandel]]              |Microsoft          |C, T   |              |
