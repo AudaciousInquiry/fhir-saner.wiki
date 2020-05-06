@@ -42,6 +42,7 @@ The following people and organizations have signed up to contribute to this proj
 |Rob McCready                                             |MITRE Corporation  |T      |Inferno       |
 |[[https://github.com/cmoesel][Chris Moesel]]             |MITRE Corporation  |C      |Sushi Expert  |
 |[[https://github.com/seandavi][Sean Davis]]              |National Cancer Institute|D|              |
+|[[https://github.com/jorgeirizarry][Jorge Irizarry]]     |NC Health Connex   |T      |              |
 |[[https://github.com/ekivemark][Mark Scrimshire]]        |New Wave           |C      |              |
 |[[mailto:devanchak@nextgen.com][Dale Evanchak]]          |NextGen            |D      |              |
 |[[mailto:bmoen@nextgen.com][Brent Moen]]                 |NextGen            |D      |              | 
