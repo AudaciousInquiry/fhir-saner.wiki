@@ -8,7 +8,7 @@
 * [Sign Up](Sign-Up)
 * [Two Page Summary](https://docs.google.com/viewer?url=images/SANER_Project_Overview.pdf)
 </details>
-<details><summary><a href="Acknowledgements">Acknowledgements</a></summary></details>
+<a href="Acknowledgements">Acknowledgements</a>
 <details><summary><a href='Subject-matter-'Lion'-Teams'>Lion Teams</a></summary>
 
 * [Team: Content](Team-Content)
