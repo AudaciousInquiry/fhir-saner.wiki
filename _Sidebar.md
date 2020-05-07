@@ -1,4 +1,5 @@
 [Home](Home)
+[Acknowledgements](Acknowledgements)
 <details><summary><a href="About-The-Saner-Project">About The Saner Project</a></summary>
 
 * [Current Work](Current-Work)
@@ -8,7 +9,6 @@
 * [Sign Up](Sign-Up)
 * [Two Page Summary](https://docs.google.com/viewer?url=images/SANER_Project_Overview.pdf)
 </details>
-<a href="Acknowledgements">Acknowledgements</a>
 <details><summary><a href='Subject-matter-'Lion'-Teams'>Lion Teams</a></summary>
 
 * [Team: Content](Team-Content)
