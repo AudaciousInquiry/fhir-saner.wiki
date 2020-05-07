@@ -54,7 +54,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[https://github.com/DavidPyke][David Pyke]]             |Ready Computing    |C      |HL7 Liaison   |
 |[[https://github.com/AdamDolde-SAS][Adam Dolde]]         |SAS Institute      |D, T   |              |
 |Gretta Boone*                                            |Student            |C      |              |
-|Madan Upadhyay                                           |Software Developer |D, C   |              |
+|[[https://github.com/madandu][Madan Upadhyay]]           |Software Developer |D, C   |              |
 |[[https://github.com/rswaineng][Rebecca Swain-Eng]]      |Swain-Eng Associates|C     |              |
 |[[https://github.com/awatson1978][Abigail Watson]]       |Symptomatic        |T      |              |
 |[[https://github.com/srenly-ucsf][Sondra Renly]]         |UCSF               |C      |              |
