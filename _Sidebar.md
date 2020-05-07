@@ -1,6 +1,6 @@
 [Home](Home)
 <details><summary><a href="About-The-Saner-Project">About The Saner Project</a></summary>
-
+<details><summary><a href="Acknowledgements">Acknowledgements</a></summary>
 * [Current Work](Current-Work)
 * [Education and Slides](Education-and-Slides)
 * [FAQ](FAQ)
