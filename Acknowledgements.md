@@ -4,7 +4,7 @@
 <!--<a href='http://www.hl7.org'><img src='http://www.hl7.org/assets/systemimages/hl7-logo-header.png'/></a>-->&#xA0;&#xA0;&#xA0;
 <a href='https://www.iheusa.org'><img src='https://www.iheusa.org/sites/iheusa/files/ihe_usa.png'/></a>&#xA0;&#xA0;&#xA0;
 <a href='https://mitre.org'><img src='images/mitre.jpg'/></a>
-<a href='http://healthit.gov'><img src='images/oncblue.png' height='58px'/></a>
+<a href='http://healthit.gov'><img src='images/oncblue.png' height='116px'/></a>
 </div>
 
 <!--
