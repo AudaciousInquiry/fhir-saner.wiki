@@ -5,7 +5,7 @@
   * http://prototype-erp-fhir.azurewebsites.net/
 
 * Audacious Inquiry
-  * http://54.158.178.69:8080/hapi-fhir-jpaserver/
+  * http://test.sanerproject.org:8080/
 
 
 > One important note is that all auto-loaded data in the servers above is tagged:
