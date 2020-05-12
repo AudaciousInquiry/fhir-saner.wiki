@@ -1,3 +1,21 @@
+# HL7 Connectathon Meetings
+## Official hours of Connectathon:
+* Wednesday, May 13, 2020: 4pm ET – 7pm EST; some will start earlier at 9am ET if others want to start any time before 4pm ET
+* Thursday, May 14, 2020: 9am ET – 7pm EST
+* Friday, May 15, 2020: 9am ET – 6pm ET with wrap-up from 6-630pm ET
+## Touchpoints
+Touchpoints will be held on this line at the following times (All ET)
+* Wednesday, May 13th - 9:00a, 1:00p, 5:00p, 9:00p 
+* Thursday, May 14th - 9:00a, 1:00p, 5:00p, 9:00p 
+* Friday, May 15th - 9:00a, 1:00p, 5:00p, 
+
+## Virtual Tours 
+We are hosting a virtual tour of the HL7 Connectathon track where these resources are being tested in real-time with hospital IT systems from vendors like Epic, Cerner and GE Healthcare along with other interactive software solutions from Microsoft, AWS and ESRI.  These virtual tours will occur **Thursday 3-3:45 ET and Friday 11-11:45 ET,** during the HL7 Connectathon activities, and will include opportunities to speak to participants who are implementing the specification, and others from MITRE and IHE USA who are validating the results.
+* If you are interested in joining this session please email Katie Iser and Keith Boone at kiser@ainq.com and kboone@ainq.com
+
+
+***
+
 Meetings are scheduled for Monday/Wednesday/Friday at **12:00 noon Eastern**, **9am Pacific**.
 
 Overview meetings for new Participants are scheduled Tuesday/Thursday at **3:00 pm Eastern**, **12 noon Pacific**
