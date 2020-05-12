@@ -4,7 +4,7 @@
 * Thursday, May 14, 2020: 9am ET – 7pm EST
 * Friday, May 15, 2020: 9am ET – 6pm ET with wrap-up from 6-630pm ET
 ## Touchpoints
-Touchpoints will be held on this line at the following times (All ET)
+Touchpoints will be held on [this line](https://meetings.ringcentral.com/j/5931170139) at the following times (All ET)
 * Wednesday, May 13th - 9:00a, 1:00p, 5:00p, 9:00p 
 * Thursday, May 14th - 9:00a, 1:00p, 5:00p, 9:00p 
 * Friday, May 15th - 9:00a, 1:00p, 5:00p, 
