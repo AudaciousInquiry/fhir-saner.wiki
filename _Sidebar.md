@@ -1,6 +1,8 @@
 [Home](Home)
 
 [Acknowledgements](Acknowledgements)
+
+[Connectathon Tour Slides](https://docs.google.com/viewer?url=https://github.com/AudaciousInquiry/fhir-saner/wiki/images/Saner%20Vision.pdf)
 <details><summary><a href="About-The-Saner-Project">About The Saner Project</a></summary>
 
 * [Current Work](Current-Work)
