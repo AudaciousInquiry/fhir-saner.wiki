@@ -5,7 +5,7 @@
   * http://prototype-erp-fhir.azurewebsites.net/
 
 * Audacious Inquiry
-  * http://test.sanerproject.org/
+  * http://3.82.176.68/ (was test.sanerproject.org and will be again)
 
 
 > One important note is that all auto-loaded data in the servers above is tagged:
