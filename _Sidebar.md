@@ -3,6 +3,9 @@
 [Acknowledgements](Acknowledgements)
 
 [Connectathon Tour Slides](https://docs.google.com/viewer?url=https://github.com/AudaciousInquiry/fhir-saner/wiki/images/Saner%20Vision.pdf)
+
+[SANER Connectathon 24 Report Out](https://docs.google.com/viewer?url=https://github.com/AudaciousInquiry/fhir-saner/wiki/images/SANER_Connectathon_24_Report_Out.pdf)
+
 <details><summary><a href="About-The-Saner-Project">About The Saner Project</a></summary>
 
 * [Current Work](Current-Work)
@@ -45,21 +48,27 @@
 * [Current Work](Current-Work)
 * [Weekly Status](Weekly-Status)
 * [Minutes](Minutes)
-  - [2020-04-17](%C2%A02020-04-17-Minutes) 
-  - [2020-04-15](%C2%A02020-04-15-Minutes) 
-  - [2020-04-14](%C2%A02020-04-14-Minutes) 
-  - [2020-04-13](%C2%A02020-04-13-Minutes) 
-  - [2020-04-10](%C2%A02020-04-10-Minutes) 
-  - [2020-04-08](%C2%A02020-04-08-Minutes) 
-  - [2020-04-03](%C2%A02020-04-03-Minutes) 
-  - [2020-04-01](%C2%A02020-04-01-Minutes) 
-  - [2020-03-31](%C2%A02020-03-31-Minutes) 
-  - [2020-03-30](%C2%A02020-03-30-Minutes) 
-  - [2020-03-27](%C2%A02020-03-27-Minutes) 
-  - [2020-03-26](%C2%A02020-03-26-Minutes) 
-  - [2020-03-25](%C2%A02020-03-25-Minutes) 
-  - [2020-03-24](%C2%A02020-03-24-Minutes) 
-* Agenda Template 
+  - [2020-04-17](%C2%A02020-04-17-Minutes)
+  - [2020-04-15](%C2%A02020-04-15-Minutes)
+  - [2020-04-14](%C2%A02020-04-14-Minutes)
+  - [2020-04-13](%C2%A02020-04-13-Minutes)
+  - [2020-04-10](%C2%A02020-04-10-Minutes)
+  - [2020-04-08](%C2%A02020-04-08-Minutes)
+  - [2020-04-03](%C2%A02020-04-03-Minutes)
+  - [2020-04-01](%C2%A02020-04-01-Minutes)
+  - [2020-03-31](%C2%A02020-03-31-Minutes)
+  - [2020-03-30](%C2%A02020-03-30-Minutes)
+  - [2020-03-27](%C2%A02020-03-27-Minutes)
+  - [2020-03-26](%C2%A02020-03-26-Minutes)
+  - [2020-03-25](%C2%A02020-03-25-Minutes)
+  - [2020-03-24](%C2%A02020-03-24-Minutes)
+* Agenda Template
+</details>
+<details><summary>Saner in the Media</summary>
+* [Healthcare Innovation - Interview with Scott Azfal](https://www.hcinnovationgroup.com/interoperability-hie/fast-healthcare-interoperability-resources-fhir/article/21135564/interview-with-audacious-inquiry-on-saner-project-pulsecovid-edition)
+* [Healthcare IT Today - Blog Post](https://www.healthcareittoday.com/2020/04/24/saner-project-coordinates-sharing-of-hospital-bed-capacity-and-availability-of-critical-resources-during-covid-19/)
+* [Technical.ly Baltimore - Local company brings APIs to COVID Fight](https://technical.ly/baltimore/2020/04/29/audacious-inquiry-brings-open-source-tools-api-data-fight-against-covid19-healthcare/)
+* [STAT - Ventilators will sit unused (Halamka et. al.)](https://www.statnews.com/2020/05/04/ventilators-sit-unused-without-national-data-sharing/)
 </details>
 <details><summary>Testing</summary>
 
