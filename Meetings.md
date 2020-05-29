@@ -16,9 +16,9 @@ We are hosting a virtual tour of the HL7 Connectathon track where these resource
 
 ***
 
-Meetings are scheduled for Monday/Wednesday/Friday at **12:00 noon Eastern**, **9am Pacific**.
+Meetings are scheduled for Monday/Friday at **12:00 noon Eastern**, **9am Pacific**.
 
-Overview meetings for new Participants are scheduled Tuesday/Thursday at **3:00 pm Eastern**, **12 noon Pacific**
+Overview meetings for new Participants are the first Thursday of each month at **3:00 pm Eastern**, **12 noon Pacific**
 
 Minutes can be found on [Minutes](https://github.com/audaciousinquiry/fhir-saner/wiki/Minutes)
 
