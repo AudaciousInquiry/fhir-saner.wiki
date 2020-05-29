@@ -20,7 +20,7 @@ Meetings are scheduled for Monday/Friday at **12:00 noon Eastern**, **9am Pacifi
 
 Overview meetings for new Participants are the first Thursday of each month at **3:00 pm Eastern**, **12 noon Pacific**
 
-Minutes can be found on [Minutes](https://github.com/audaciousinquiry/fhir-saner/wiki/Minutes)
+Minutes can be found on [Minutes](https://confluence.hl7.org/display/PA/FHIR-SANER+IG+Meeting+Agendas+and+Minutes)
 
 Join from PC, Mac, Linux, iOS or Android: [https://meetings.ringcentral.com/j/4801247062](https://meetings.ringcentral.com/j/4801247062)
 
