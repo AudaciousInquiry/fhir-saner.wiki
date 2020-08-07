@@ -35,6 +35,7 @@ The following people and organizations have signed up to contribute to this proj
 |[[https://github.com/smrobertson-kp][Scott Roberson]]    |Kaiser Permanente  |C      |Oasis Liaison |
 |[[https://github.com/seanmcilvenna][Sean McIlvenna]]     |Lantana Consulting |T      |              |
 |[[https://github.com/rgeimer][Rick Geimer]]              |Lantana Consulting |T      |              |
+|[[https://github.com/kreislera][Austin Kreisler]]        |Leidos             |C      |              |
 |[[https://github.com/BenLevy62][Ben Levy]]                |Lyniate            |D, T   |              |
 |[[mailto:sean.zitello@lyniate.com][Sean Zitello]]        |Lyniate            |D, T   |              |
 |[[mailto:jwall@meditech.com][Joe Wall]]                  |MediTech           |D      |              |
