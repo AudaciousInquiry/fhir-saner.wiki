@@ -18,7 +18,7 @@ We are hosting a virtual tour of the HL7 Connectathon track where these resource
 
 Meetings are scheduled for Monday/Friday at **12:00 noon Eastern**, **9am Pacific**.
 
-Overview meetings for new Participants are the first Thursday of each month at **3:00 pm Eastern**, **12 noon Pacific**
+Overview meetings for new Participants are held on an as-needed basis. If you would like an overview session please reach out to Katie Iser at kiser@ainq.com 
 
 Minutes can be found on [Minutes](https://confluence.hl7.org/display/PA/FHIR-SANER+IG+Meeting+Agendas+and+Minutes)
 
